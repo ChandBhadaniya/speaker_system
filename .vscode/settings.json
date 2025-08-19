@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "app_main.h": "c",
+        "tones.h": "c",
+        "config.h": "c"
+    }
+}
